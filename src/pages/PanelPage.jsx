@@ -3,6 +3,42 @@ import { Link } from "react-router-dom";
 import { Arrow, Brand, Photo } from "../components/showcase/Shared.jsx";
 const projects = [
   {
+    id: "dental-signature",
+    kind: "form",
+    name: "Form Dental",
+    sector: "dental",
+    category: "PREMIUM DİŞ KLİNİĞİ",
+    format: "Premium konsept",
+    line: (
+      <>
+        Daha çok siz.
+        <br />
+        Daha az belirsizlik.
+      </>
+    ),
+    image: "form-clinic",
+    description:
+      "Beyaz, gümüş ve gece mavisi. Mimari bir klinik kimliği, panoramik görseller ve yatay tedavi keşfi.",
+  },
+  {
+    id: "lawyer-signature",
+    kind: "monogram",
+    name: "Monogram Legal",
+    sector: "lawyer",
+    category: "PREMIUM HUKUK BÜROSU",
+    format: "Premium konsept",
+    line: (
+      <>
+        Bazı kararlar,
+        <br />
+        <em>daha yakından.</em>
+      </>
+    ),
+    image: "monogram-room",
+    description:
+      "Koyu kahve ve bakır. Özel danışmanlığa odaklanan, tipografisi güçlü ve sakin bir hukuk kimliği.",
+  },
+  {
     id: "dental-boutique",
     kind: "mola",
     name: "Mola Dental",
@@ -138,7 +174,7 @@ export default function PanelPage() {
             <p>
               İşletmenizin karakterini taşıyan web siteleri.
               <br />
-              İki sektör, altı farklı bakış. İçeri girin, farkı hissedin.
+              İki sektör, sekiz farklı bakış. İçeri girin, farkı hissedin.
             </p>
             <span>
               VECTLAS SEÇKİSİ
@@ -150,7 +186,7 @@ export default function PanelPage() {
         <section className="studio-collection" id="koleksiyon">
           <div className="collection-bar">
             <h2>
-              Tasarımları keşfedin <sup>06</sup>
+              Tasarımları keşfedin <sup>08</sup>
             </h2>
             <div
               className="studio-filters"

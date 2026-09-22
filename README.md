@@ -1,9 +1,11 @@
 # Vectlas Studio — Web tasarım seçkisi
 
-Atakum'daki diş klinikleri ve hukuk büroları için altı özgün örnek marka ve web deneyimi. Tamamen frontend; backend, gerçek randevu gönderimi veya veri kaydı içermez.
+Atakum'daki diş klinikleri ve hukuk büroları için sekiz özgün örnek marka ve web deneyimi. Tamamen frontend; backend, gerçek randevu gönderimi veya veri kaydı içermez.
 
 | Tasarım | Kimlik | Sayfalar |
 |---|---|---|
+| Form Dental | Beyaz / gece mavisi, panoramik mekân ve yatay tedavi keşfi | `/demo/dental-signature` |
+| Monogram Legal | Koyu kahve / bakır, tipografik açılış ve seçilebilir çalışma alanları | `/demo/lawyer-signature` |
 | Mola Dental | Sıcak turuncu, büyük tipografi, butik fotoğraf kolajı | `/demo/dental-boutique` |
 | Av. Deniz Soyer | Bordo / taş, sabit yan menü, kişisel portre ve mektup düzeni | `/demo/lawyer-personal` |
 | Liva Dental | Açık mavi, doğal portre, sıcak ve ferah | `/demo/dental-light` |
@@ -70,3 +72,7 @@ Yazı tipleri: Google Fonts üzerinden DM Sans, Lora ve Manrope. Vercel SPA yön
 Premium sitelerin alt bölümleri de ayrı bir kompozisyon kullanır (`src/styles/premium-depth.css`): NovaDent'te mürdüm zemin üzerinde kademeli fotoğraflı tedaviler, görsele bindirilmiş galeri açıklaması ve özel tedavi sayfası; Atlas'ta koyu zeminli numaralı hizmet listesi, asimetrik çalışma notları ve ayrı iletişim düzeni bulunur. Standart tasarımların stilleri bu dosya tarafından değiştirilmez.
 
 NovaDent ve Atlas Legal ana sayfaları, görsel üzerine yazılı tam genişlikte hero kullanır. Menü ana sayfada görsel üzerinde, alt sayfalarda normal konumundadır. Portfolyo önizlemeleri aynı düzenleri yansıtır. Bu iki açılış için yerleşik image_gen ile üretilen temsili mekân görsellerinin dosyaları ve tam promptları `public/images/GENERATED.md` içindedir; yukarıdaki Unsplash kaynak listesi diğer fotoğrafları kapsar.
+
+## Yeni premium konseptler
+
+`src/demos/SignatureDemos.jsx` ve `src/styles/signature.css`, Form Dental ve Monogram Legal tasarımlarını içerir. Form panoraması kullanıcı başlatınca hareket eder; azaltılmış hareket tercihini destekler. Tedavi koleksiyonu kaydırma ve ok düğmeleriyle, Monogram alanları klavye destekli sekmelerle çalışır. İki sitede de native dialog içinde örnek görüşme formu bulunur. Görsellerin üretim modu ve tam promptları `public/images/SIGNATURE-GENERATED.md` dosyasındadır.

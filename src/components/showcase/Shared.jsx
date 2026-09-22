@@ -22,6 +22,8 @@ export function Arrow({ diagonal = false }) {
 }
 
 export function Brand({ kind }) {
+  if (kind === "form") return <span className="brand brand-form">form dental</span>;
+  if (kind === "monogram") return <span className="brand brand-monogram">MONOGRAM</span>;
   if (kind === "mola")
     return <span className="brand brand-mola">mola dental</span>;
   if (kind === "deniz")
@@ -327,6 +329,8 @@ export function RouteReset() {
       );
     } else window.scrollTo({ top: 0, behavior: "instant" });
     const titles = {
+      "dental-signature": "Form Dental · Daha çok siz",
+      "lawyer-signature": "Monogram Legal · Daha yakından",
       "dental-boutique": "Mola Dental · Gül biraz.",
       "lawyer-personal": "Av. Deniz Soyer · Önce sizi dinleyelim",
       "dental-light": "Liva Dental · Kendiniz gibi gülümseyin",
