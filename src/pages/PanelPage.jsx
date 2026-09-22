@@ -135,6 +135,16 @@ const projects = [
       "Çağdaş, net ve kendinden emin. İş dünyasının dilini konuşan kurumsal bir hukuk sitesi.",
   },
 ];
+const characters = {
+  liva: "Ferah",
+  nova: "Rafine",
+  mola: "Samimi",
+  form: "Minimal",
+  arven: "İnsan odaklı",
+  atlas: "Kurumsal",
+  deniz: "Kişisel",
+  monogram: "Prestijli",
+};
 function StudioLogo() {
   return (
     <svg
@@ -172,9 +182,9 @@ export default function PanelPage() {
           </h1>
           <div className="studio-intro-bottom">
             <p>
-              İşletmenizin karakterini taşıyan web siteleri.
+              İşletmenizin dijitalde nasıl görünebileceğini keşfedin.
               <br />
-              İki sektör, sekiz farklı bakış. İçeri girin, farkı hissedin.
+              İki sektör, sekiz farklı kimlik. Size yakın olanı bulun.
             </p>
             <span>
               VECTLAS SEÇKİSİ
@@ -183,6 +193,18 @@ export default function PanelPage() {
             </span>
           </div>
         </section>
+        <div className="studio-sector-entry" aria-label="Sektörünüzü seçin">
+          <a href="#koleksiyon" onClick={() => setFilter("dental")}>
+            <span>Diş klinikleri</span>
+            <small>4 farklı konsept</small>
+            <Arrow diagonal />
+          </a>
+          <a href="#koleksiyon" onClick={() => setFilter("lawyer")}>
+            <span>Hukuk büroları</span>
+            <small>4 farklı konsept</small>
+            <Arrow diagonal />
+          </a>
+        </div>
         <section className="studio-collection" id="koleksiyon">
           <div className="collection-bar">
             <h2>
@@ -247,6 +269,9 @@ export default function PanelPage() {
                   </Link>
                   <div className="project-meta">
                     <div>
+                      <span className="project-character">
+                        {characters[p.kind]}
+                      </span>
                       <h3>
                         <Link to={`/demo/${p.id}`}>{p.name}</Link>
                       </h3>
@@ -262,18 +287,29 @@ export default function PanelPage() {
               v.
             </span>
             <h2>
-              Birbirine benzeyen siteler değil,
+              Bir sonraki tasarım,
               <br />
-              <span>kendine benzeyen markalar.</span>
+              <span>sizin markanızı anlatsın.</span>
             </h2>
             <p>
-              Bu seçkideki markalar, farklı tasarım yaklaşımlarını göstermek
-              için oluşturuldu. Her tasarım; işletmenin adı, görselleri ve
-              içeriğiyle yeniden şekillenir.
+              Burada gördükleriniz bir başlangıç. Görsel dili, metinleri ve
+              ziyaretçinin izleyeceği yolu işletmenizin karakterine göre
+              birlikte şekillendirelim.
             </p>
-            <a href="#koleksiyon" className="text-link">
-              Size yakın olanı keşfedin <Arrow />
-            </a>
+            <div className="studio-project-contact">
+              <a
+                href="https://wa.me/905070961896?text=Merhaba%2C%20Vectlas%20%C3%B6rneklerini%20inceledim.%20Web%20sitem%20i%C3%A7in%20g%C3%B6r%C3%BC%C5%9Fmek%20istiyorum."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="studio-project-button"
+              >
+                Projenizi konuşalım <Arrow diagonal />
+              </a>
+              <a href="mailto:info@vectlas.com">info@vectlas.com</a>
+            </div>
+            <span className="studio-contact-number">
+              WhatsApp · 0507 096 18 96
+            </span>
           </div>
         </section>
       </main>

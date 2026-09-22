@@ -1,3 +1,4 @@
+import { demoNotice } from "./DemoNotice.jsx";
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 
@@ -22,8 +23,10 @@ export function Arrow({ diagonal = false }) {
 }
 
 export function Brand({ kind }) {
-  if (kind === "form") return <span className="brand brand-form">form dental</span>;
-  if (kind === "monogram") return <span className="brand brand-monogram">MONOGRAM</span>;
+  if (kind === "form")
+    return <span className="brand brand-form">form dental</span>;
+  if (kind === "monogram")
+    return <span className="brand brand-monogram">MONOGRAM</span>;
   if (kind === "mola")
     return <span className="brand brand-mola">mola dental</span>;
   if (kind === "deniz")
@@ -171,10 +174,7 @@ export function Footer({ kind, base, links = [] }) {
                 ? "Arven Hukuk"
                 : "Atlas Legal"}
         </span>
-        <span>
-          Vectlas tarafından hazırlanan örnek marka ve web sitesi. Görseller
-          temsilidir.
-        </span>
+        <span>{demoNotice}</span>
         <Link to="/">Vectlas Studio ↗</Link>
       </div>
     </footer>

@@ -47,7 +47,11 @@ Eski demo bileşenleri ve `legacy/` önceki çalışmaları korumak için tutulm
 - Klavye odağı, içeriğe atlama bağlantıları ve azaltılmış hareket desteği
 - Sayfa değişiminde başa dönüş; bilinmeyen alt sayfalar için 404 görünümü
 
-İşletme adları ve içerikleri örnektir; sahte hasta yorumları, başarı oranları, avukat kimlikleri veya telefon numaraları kullanılmaz. Fotoğraflar temsili olarak işaretlenmiştir.
+İşletme adları ve kişi profilleri açıkça belirtilmiş kurgusal örneklerdir; hasta yorumları, başarı oranları, eğitim veya baro kaydı iddiaları kullanılmaz. Fotoğraflar temsilidir. Ana sayfadaki Vectlas iletişim bilgileri gerçektir.
+
+## Profil ve iletişim eklemeleri
+
+Liva hekim tanıtımı, Atlas ekip profilleri ve Monogram görüşme hazırlığı `TrustDetails.jsx` içindedir. Sekiz demoda mobil Ara / WhatsApp / Randevu veya Görüşme çubuğu bulunur; örnek düğmeler açıklama ve yerel form önizlemesi açar. Ana sayfa sektör kısayolları, tasarım karakteri etiketleri ve Vectlas WhatsApp / e-posta bağlantıları içerir. Tüm demo footer'ları ortak `DemoNotice.jsx` metnini kullanır. Yeni görsellerin tam promptları `public/images/TRUST-GENERATED.md` dosyasındadır.
 
 Yeni etkileşimler `src/components/showcase/Experiences.jsx`, görsel düzenlemeler `src/styles/refinement.css` içindedir. Ek iki mekân görselinin üretim modu ve tam promptları `public/images/POLISH-GENERATED.md` dosyasındadır.
 

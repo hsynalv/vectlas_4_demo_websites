@@ -1,3 +1,5 @@
+import { MeetingPreparation } from "../components/showcase/TrustDetails.jsx";
+import { demoNotice } from "../components/showcase/DemoNotice.jsx";
 import { useEffect, useId, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -53,13 +55,9 @@ function SignatureFooter({ name }) {
   return (
     <footer className="signature-footer">
       <strong>{name}</strong>
-      <p>
-        Vectlas için hazırlanmış örnek marka ve web sitesi.
-        <br />
-        İçerikler ve mekân görselleri temsilidir.
-      </p>
+      <p>{demoNotice}</p>
       <Link to="/">
-        Koleksiyona dön <Arrow diagonal />
+        Vectlas Studio <Arrow diagonal />
       </Link>
     </footer>
   );
@@ -519,6 +517,7 @@ export function Monogram() {
             ))}
           </div>
         </section>
+        <MeetingPreparation />
         <section className="monogram-contact">
           <span className="signature-label">İLK GÖRÜŞME</span>
           <h2>

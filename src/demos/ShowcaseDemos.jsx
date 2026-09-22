@@ -1,4 +1,8 @@
 import {
+  LivaDoctor,
+  AtlasPeople,
+} from "../components/showcase/TrustDetails.jsx";
+import {
   TreatmentExplorer,
   ClinicGallery,
   ConsultationGuide,
@@ -111,7 +115,7 @@ export function Liva() {
         kind="liva"
         base={LIVA}
         links={[
-          ["Yaklaşımımız", "#yaklasim"],
+          ["Hekiminiz", "#hekiminiz"],
           ["Tedaviler", "#tedaviler"],
           ["Merak ettikleriniz", "#sorular"],
         ]}
@@ -193,6 +197,7 @@ export function Liva() {
           </div>
         </section>
         <TreatmentExplorer />
+        <LivaDoctor />
         <section className="liva-clinic">
           <Photo
             src="clinic"
@@ -835,6 +840,7 @@ function AtlasHome() {
           ))}
         </div>
       </section>
+      <AtlasPeople compact />
       <FieldNotes />
       <section className="atlas-callout">
         <p className="eyebrow">DOĞRU SORULARLA BAŞLAYALIM.</p>
@@ -906,14 +912,7 @@ function AtlasTeam() {
           önem veren bir çalışma kültürü.
         </p>
       </section>
-      <div className="wide-photo">
-        <Photo
-          src="office"
-          alt="Birlikte çalışmaya uygun aydınlık toplantı alanı"
-          eager
-        />
-        <span>Birlikte düşünmek için alan · Temsili ofis görseli</span>
-      </div>
+      <AtlasPeople />
       <section className="section atlas-team-copy">
         <h2>
           Dosyanızın arkasında

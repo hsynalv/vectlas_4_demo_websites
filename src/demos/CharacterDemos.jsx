@@ -1,3 +1,4 @@
+import { demoNotice } from "../components/showcase/DemoNotice.jsx";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -28,12 +29,9 @@ function ConceptFooter({ name }) {
   return (
     <footer className="concept-footer">
       <span>{name} · Atakum, Samsun</span>
-      <p>
-        Vectlas tarafından hazırlanmış örnek marka ve site. Kişiler ve görseller
-        temsilidir.
-      </p>
+      <p>{demoNotice}</p>
       <Link to="/">
-        Tüm tasarımlar <Arrow />
+        Vectlas Studio <Arrow />
       </Link>
     </footer>
   );
