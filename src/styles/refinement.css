@@ -1,0 +1,597 @@
+.site-menu {
+  font-size: 13px;
+}
+.site .section p:not(.eyebrow):not(.form-note):not(.gallery-disclaimer),
+.liva-clinic p:not(.eyebrow),
+.nova-editorial p:not(.eyebrow) {
+  font-size: 15px;
+}
+.site .eyebrow {
+  line-height: 1.6;
+}
+.site .button {
+  min-height: 48px;
+}
+.site .footer-bottom {
+  font-size: 10px;
+}
+.treatment-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-bottom: 1px solid var(--line);
+  margin: 36px 0 28px;
+}
+.treatment-tabs button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  padding: 22px 16px;
+  background: transparent;
+  color: var(--muted);
+  border-bottom: 2px solid transparent;
+  font-size: 14px;
+}
+.treatment-tabs button[aria-selected="true"] {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: #eaf1f7;
+}
+.treatment-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #eef3f7;
+}
+.treatment-story-photo {
+  position: relative;
+  min-height: 470px;
+  overflow: hidden;
+}
+.treatment-story-photo .photo {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  object-fit: cover;
+}
+.treatment-story-photo > span {
+  position: absolute;
+  bottom: 20px;
+  left: 22px;
+  color: #fff;
+  background: #16314bdb;
+  padding: 10px 14px;
+  font-size: 9px;
+  letter-spacing: 0.12em;
+}
+.treatment-story-copy {
+  padding: clamp(28px, 4vw, 64px);
+  align-self: center;
+}
+.site .treatment-story-copy h3 {
+  font-size: clamp(28px, 3vw, 42px);
+  white-space: pre-line;
+  margin: 18px 0 22px;
+}
+.treatment-question {
+  display: flex;
+  gap: 14px;
+  border-top: 1px solid var(--line);
+  margin-top: 26px;
+  padding-top: 20px;
+}
+.treatment-question > span {
+  font-size: 26px;
+}
+.treatment-story-copy .text-link {
+  margin-top: 26px;
+}
+.gallery-stage {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+  background: #e9e1d8;
+  color: #46343e;
+}
+.gallery-image {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  background: #d9c9b8;
+}
+.gallery-image .photo {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  transition: transform 0.7s;
+}
+.gallery-image:hover .photo {
+  transform: scale(1.025);
+}
+.gallery-enlarge {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  padding: 12px 18px;
+  background: #fffdf5ee;
+  color: #46343e;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 12px;
+}
+.gallery-caption {
+  padding: clamp(25px, 3vw, 46px);
+  align-self: center;
+}
+.gallery-caption > span {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+}
+.site .gallery-caption h3 {
+  font-size: clamp(29px, 3vw, 42px);
+  margin: 40px 0 22px;
+}
+.gallery-controls {
+  display: flex;
+  gap: 24px;
+  margin-top: 24px;
+}
+.gallery-controls button {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 0 14px;
+  background: transparent;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  text-align: left;
+  flex: 1;
+  font-size: 13px;
+}
+.gallery-controls button[aria-pressed="true"] {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.gallery-controls button > svg {
+  margin-left: auto;
+}
+.gallery-thumb .photo {
+  width: 76px;
+  height: 56px;
+  object-fit: cover;
+}
+.gallery-disclaimer {
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 18px;
+}
+.consultation-guide {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #eae8dc;
+  color: #273d31;
+}
+.consultation-photo {
+  position: relative;
+  min-height: 720px;
+}
+.consultation-photo > .photo {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.consultation-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 30%, #15291bca);
+}
+.consultation-photo > div {
+  position: absolute;
+  bottom: 58px;
+  left: 10%;
+  right: 8%;
+  color: #fff;
+  z-index: 1;
+}
+.consultation-photo h2 {
+  margin-top: 18px;
+}
+.consultation-checklist {
+  padding: 65px clamp(28px, 5vw, 80px);
+}
+.site .consultation-checklist h3 {
+  font-size: clamp(30px, 3vw, 44px);
+  margin: 16px 0 22px;
+}
+.consultation-checklist > p:not(.eyebrow) {
+  font-size: 14px;
+}
+.prep-list {
+  margin-top: 28px;
+}
+.prep-list label {
+  display: flex;
+  gap: 16px;
+  padding: 20px 0;
+  border-top: 1px solid #c9cec3;
+  cursor: pointer;
+  position: relative;
+}
+.prep-list input {
+  position: absolute;
+  opacity: 0;
+  width: 24px;
+  height: 24px;
+}
+.prep-check {
+  flex: 0 0 24px;
+  height: 24px;
+  border: 1px solid #778979;
+  display: grid;
+  place-items: center;
+  color: transparent;
+  margin-top: 2px;
+}
+.prep-list input:focus-visible + .prep-check {
+  outline: 3px solid #9a61dc;
+  outline-offset: 4px;
+}
+.prep-list .is-checked .prep-check {
+  background: #294936;
+  color: white;
+}
+.prep-list strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.prep-list label > span:last-child > span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #526255;
+}
+.prep-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  margin: 8px 0 30px;
+  gap: 10px;
+}
+.prep-status button {
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+  min-height: 36px;
+}
+.notes-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 24px;
+  margin-top: 40px;
+}
+.note-card {
+  position: relative;
+  text-align: left;
+  background: #e7e9e8;
+  color: #1b2d3a;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0;
+  transition: background 0.25s;
+}
+.note-card:hover {
+  background: #dce2e3;
+}
+.note-card > .photo {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+}
+.note-card-content {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.note-category {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 9px;
+  letter-spacing: 0.07em;
+}
+.note-category > span {
+  color: #596a72;
+}
+.site .note-card h3 {
+  font-size: clamp(26px, 2.4vw, 36px);
+  margin: 55px 0 20px;
+  line-height: 1.2;
+}
+.site .note-featured h3 {
+  margin-top: 25px;
+}
+.site .note-card p {
+  font-size: 13px !important;
+}
+.note-read {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 35px;
+  margin-top: auto;
+  font-size: 12px;
+}
+.contact-assurance {
+  display: flex;
+  gap: 18px;
+  margin-top: 32px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+  max-width: 390px;
+}
+.assurance-symbol {
+  font-size: 28px;
+}
+.contact-assurance strong {
+  font-size: 14px;
+  display: block;
+  font-weight: 500;
+}
+.contact-assurance p > span {
+  font-size: 12px;
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+}
+.experience-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: #f4f1ea;
+  color: #293640;
+  width: min(1100px, calc(100% - 40px));
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+  box-shadow: 0 30px 100px #0005;
+}
+.experience-dialog::backdrop {
+  background: #111b24c9;
+  backdrop-filter: blur(7px);
+}
+.dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #d6d7d1;
+}
+.site .dialog-header h2 {
+  font-family: inherit;
+  font-size: 12px;
+  letter-spacing: 0;
+}
+.dialog-close {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: transparent;
+  color: inherit;
+  min-height: 44px;
+  font-size: 12px;
+}
+.dialog-close span {
+  font-size: 28px;
+}
+.gallery-dialog .dialog-content > .photo {
+  width: 100%;
+  height: min(65dvh, 680px);
+  object-fit: contain;
+  background: #25201e;
+}
+.gallery-dialog-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  gap: 20px;
+}
+.gallery-dialog-controls button {
+  width: 46px;
+  height: 46px;
+  border: 1px solid #c1c4bc;
+  background: transparent;
+}
+.site .gallery-dialog-controls p {
+  font-size: 13px;
+}
+.gallery-dialog-controls p span {
+  margin-left: 18px;
+  opacity: 0.6;
+}
+.article-dialog {
+  max-width: 760px;
+}
+.article-dialog article {
+  padding: clamp(25px, 5vw, 65px);
+}
+.site .article-dialog article h3 {
+  font-size: clamp(30px, 4vw, 46px);
+  margin: 20px 0 28px;
+}
+.article-dialog article > p {
+  margin-bottom: 20px;
+}
+.article-dialog aside {
+  border-left: 2px solid #526f81;
+  padding: 8px 0 8px 24px;
+  margin: 30px 0;
+}
+.article-dialog h4 {
+  font-weight: 500;
+  margin: 0 0 15px;
+}
+.article-dialog ul {
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.8;
+  list-style: disc;
+}
+.site .article-dialog p.note-context {
+  font-size: 11px;
+  color: #63707a;
+}
+@media (max-width: 900px) {
+  .gallery-stage {
+    grid-template-columns: 1fr;
+  }
+  .gallery-image .photo {
+    height: 420px;
+  }
+  .gallery-caption {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 30px;
+  }
+  .gallery-caption > span {
+    grid-column: 1 / -1;
+  }
+  .site .gallery-caption h3 {
+    margin: 0;
+  }
+  .consultation-guide {
+    grid-template-columns: 1fr;
+  }
+  .consultation-photo {
+    min-height: 440px;
+  }
+  .consultation-checklist {
+    padding: 50px 8%;
+  }
+  .notes-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .note-featured {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .note-card > .photo {
+    height: 100%;
+    min-height: 300px;
+  }
+}
+@media (max-width: 600px) {
+  .treatment-tabs {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 24px;
+  }
+  .treatment-tabs button {
+    font-size: 12px;
+    padding: 18px 10px;
+  }
+  .treatment-story {
+    grid-template-columns: 1fr;
+  }
+  .treatment-story-photo {
+    min-height: 270px;
+  }
+  .treatment-story-copy {
+    padding: 28px 22px;
+  }
+  .gallery-image .photo {
+    height: 290px;
+  }
+  .gallery-caption {
+    display: block;
+    padding: 28px;
+  }
+  .site .gallery-caption h3 {
+    margin: 20px 0 15px;
+  }
+  .gallery-controls {
+    gap: 14px;
+  }
+  .gallery-controls button {
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 11px;
+  }
+  .gallery-thumb {
+    width: 100%;
+  }
+  .gallery-thumb .photo {
+    width: 100%;
+    height: 85px;
+  }
+  .gallery-controls button > svg {
+    width: 16px;
+  }
+  .consultation-photo {
+    min-height: 360px;
+  }
+  .consultation-photo > div {
+    bottom: 36px;
+  }
+  .consultation-checklist {
+    padding: 40px 7%;
+  }
+  .notes-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .note-featured {
+    display: flex;
+  }
+  .note-card > .photo {
+    height: 220px;
+    min-height: 0;
+  }
+  .site .note-card h3 {
+    margin-top: 28px;
+  }
+  .note-card-content {
+    padding: 26px;
+  }
+  .experience-dialog {
+    width: calc(100% - 20px);
+    max-height: calc(100dvh - 20px);
+  }
+  .dialog-header {
+    padding: 10px 16px;
+  }
+  .gallery-dialog-controls {
+    padding: 10px;
+    gap: 8px;
+  }
+  .gallery-dialog .dialog-content > .photo {
+    height: auto;
+    max-height: 65dvh;
+  }
+  .gallery-dialog-controls p span {
+    display: block;
+    margin: 0;
+    text-align: center;
+  }
+  .article-dialog .button {
+    font-size: 11px;
+    padding: 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery-image .photo,
+  .note-card {
+    transition: none;
+  }
+}

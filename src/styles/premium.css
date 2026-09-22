@@ -1,0 +1,351 @@
+/* Two photographic covers; no split columns or detached image panels. */
+.cover-home {
+  position: relative;
+}
+.cover-home .site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  background: transparent;
+  border-bottom: 1px solid #ffffff30;
+  color: #fff;
+}
+.cover-home .site-header .brand {
+  color: #fff;
+}
+.cover-home .nav-action {
+  color: #fff;
+  background: #ffffff0d;
+  border: 1px solid #ffffff70;
+}
+.cover-home .nav-action:hover {
+  background: #ffffff20;
+}
+.premium-cover {
+  position: relative;
+  isolation: isolate;
+  min-height: 760px;
+  height: min(960px, 100svh);
+  width: 100%;
+  color: #fff;
+  overflow: hidden;
+  background: #302a27;
+}
+.premium-cover > .photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  object-position: center;
+}
+.cover-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.cover-description {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #f4eeea;
+}
+.cover-button {
+  min-height: 55px;
+  background: #f5f0e9;
+  color: #392c35;
+}
+.cover-baseline {
+  position: absolute;
+  bottom: 0;
+  left: 6vw;
+  right: 6vw;
+  min-height: 78px;
+  border-top: 1px solid #ffffff40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  font-size: 9px;
+  letter-spacing: 0.14em;
+}
+.cover-baseline a {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  letter-spacing: 0;
+  font-size: 11px;
+}
+.nova-cover {
+  display: grid;
+  place-items: center;
+}
+.nova-cover .cover-shade {
+  background:
+    linear-gradient(180deg, #241c2480, #241c2440 30%, #241c2459 70%, #241c24b3),
+    linear-gradient(90deg, #251d2510, #251d2570 50%, #251d2510);
+}
+.nova-cover-content {
+  text-align: center;
+  padding: 145px 24px 135px;
+}
+.nova-cover-content .eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  margin-bottom: 30px;
+}
+.nova .nova-cover h1 {
+  font-size: clamp(70px, 7.4vw, 112px);
+  line-height: 1.02;
+  font-weight: 400;
+  letter-spacing: -0.065em;
+  text-shadow: 0 2px 35px #20172030;
+}
+.nova .nova-cover h1 em {
+  color: #f4e7de;
+  font-size: 0.96em;
+}
+.nova-cover-content .cover-description {
+  margin: 30px 0 28px;
+}
+.nova-cover .cover-button {
+  border-radius: 1px;
+  font-weight: 500;
+}
+.atlas-cover {
+  display: flex;
+  align-items: flex-end;
+}
+.atlas-cover > .photo {
+  object-position: center 48%;
+}
+.atlas-cover .cover-shade {
+  background:
+    linear-gradient(90deg, #11191c9c, #11191c30 70%, #11191c18),
+    linear-gradient(180deg, #151a2075, transparent 40%, #11191cba);
+}
+.atlas-cover-content {
+  width: 100%;
+  padding: 220px 6vw 143px;
+}
+.atlas-cover-content .eyebrow {
+  letter-spacing: 0.17em;
+  margin-bottom: 28px;
+}
+.atlas .atlas-cover h1 {
+  font-size: clamp(62px, 6.4vw, 98px);
+  line-height: 1.12;
+  font-weight: 400;
+  letter-spacing: -0.05em;
+}
+.atlas .atlas-cover h1 > span {
+  color: #dfdcd5;
+}
+.atlas-cover-bottom {
+  margin-top: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+.atlas-cover .cover-button {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #ffffff75;
+  font-size: 12px;
+}
+.atlas-cover .cover-button:hover {
+  background: #ffffff14;
+}
+
+/* The portfolio previews match the new full-image compositions. */
+.preview-nova,
+.preview-atlas {
+  color: #fff;
+  isolation: isolate;
+}
+.preview-nova .preview-chrome,
+.preview-atlas .preview-chrome {
+  position: relative;
+  z-index: 2;
+  border-bottom: 1px solid #ffffff30;
+}
+.preview-nova .preview-body,
+.preview-atlas .preview-body {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  display: flex;
+  padding: 70px 28px 35px;
+}
+.preview-nova .preview-body {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.preview-atlas .preview-body {
+  align-items: flex-end;
+}
+.preview-nova .preview-body .photo,
+.preview-atlas .preview-body .photo {
+  position: absolute;
+  inset: 0;
+  border-radius: 0;
+  height: 100%;
+  z-index: -2;
+  filter: none;
+  object-position: center;
+}
+.preview-nova:after,
+.preview-atlas:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.preview-nova:after {
+  background: linear-gradient(#241c245e, #241c247a);
+}
+.preview-atlas:after {
+  background:
+    linear-gradient(90deg, #101a238f, #101a2318),
+    linear-gradient(transparent, #101a2380);
+}
+.preview-nova .preview-body h3 {
+  font-size: clamp(30px, 3.5vw, 52px);
+}
+.preview-nova .preview-body em {
+  color: #f3e2d6;
+}
+.preview-atlas .preview-body h3 {
+  font-size: clamp(26px, 2.9vw, 43px);
+}
+.preview-nova .preview-cta {
+  background: #f5f0e9;
+  color: #402e40;
+  border-radius: 0;
+}
+.preview-atlas .preview-cta {
+  background: transparent;
+  border: 1px solid #ffffff70;
+}
+.preview-nova .preview-open,
+.preview-atlas .preview-open {
+  z-index: 3;
+}
+
+@media (max-width: 760px) {
+  .cover-home .site-menu {
+    background: #302b2a;
+    color: #fff;
+    border-color: #ffffff30;
+  }
+  .premium-cover {
+    min-height: 690px;
+    height: 100svh;
+    max-height: 950px;
+  }
+  .cover-baseline {
+    min-height: 76px;
+    font-size: 7px;
+    letter-spacing: 0.08em;
+    gap: 14px;
+  }
+  .cover-baseline > span {
+    max-width: 155px;
+    line-height: 1.7;
+  }
+  .cover-baseline a {
+    font-size: 10px;
+    gap: 12px;
+  }
+  .cover-baseline a svg {
+    width: 16px;
+  }
+  .nova-cover > .photo {
+    object-position: 59% center;
+  }
+  .nova-cover-content {
+    padding: 140px 6vw 155px;
+  }
+  .nova-cover-content .eyebrow {
+    font-size: 8px;
+    letter-spacing: 0.14em;
+    margin-bottom: 28px;
+  }
+  .nova .nova-cover h1 {
+    font-size: clamp(50px, 11.8vw, 84px);
+  }
+  .nova-cover-content .cover-description {
+    font-size: 12px;
+    margin: 25px 0 28px;
+  }
+  .nova-cover .cover-shade {
+    background: linear-gradient(
+      180deg,
+      #241c2480,
+      #241c246b 30%,
+      #241c2478 65%,
+      #241c24a6
+    );
+  }
+  .atlas-cover > .photo {
+    object-position: 62% center;
+  }
+  .atlas-cover .cover-shade {
+    background: linear-gradient(
+      180deg,
+      #11191c80,
+      #11191c30 28%,
+      #11191cab 65%,
+      #11191cd9
+    );
+  }
+  .atlas-cover-content {
+    padding: 180px 6vw 126px;
+  }
+  .atlas-cover-content .eyebrow {
+    font-size: 8px;
+    margin-bottom: 24px;
+  }
+  .atlas .atlas-cover h1 {
+    font-size: clamp(40px, 9.1vw, 64px);
+    line-height: 1.13;
+  }
+  .atlas-cover-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-top: 25px;
+  }
+  .atlas-cover-bottom .cover-description {
+    font-size: 12px;
+  }
+  .atlas-cover .cover-button {
+    font-size: 11px;
+  }
+  .preview-nova .preview-body,
+  .preview-atlas .preview-body {
+    padding: 65px 20px 25px;
+  }
+  .preview-nova .preview-body h3 {
+    font-size: clamp(33px, 8.5vw, 56px);
+  }
+  .preview-atlas .preview-body h3 {
+    font-size: clamp(27px, 7vw, 43px);
+  }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .atlas .atlas-cover h1 {
+    font-size: 64px;
+  }
+  .atlas-cover-bottom {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 760px) {
+  .cover-baseline > span {
+    display: none;
+  }
+  .cover-baseline {
+    justify-content: flex-end;
+  }
+}

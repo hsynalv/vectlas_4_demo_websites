@@ -1,0 +1,34 @@
+export const imgs = {
+  clinicReception:
+    "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80",
+  dentistWorking:
+    "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1000&q=80",
+  dentalChair:
+    "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1600&q=80",
+  smile:
+    "https://images.unsplash.com/photo-1606265752439-1f18756aa376?auto=format&fit=crop&w=900&q=80",
+  tools:
+    "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1100&q=80",
+  implant:
+    "https://images.unsplash.com/photo-1598256989800-fe5f95da9127?auto=format&fit=crop&w=800&q=80",
+  whitening:
+    "https://images.unsplash.com/photo-1606811841689-23e598fc532e?auto=format&fit=crop&w=800&q=80",
+  childDental:
+    "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+  lawyerOffice:
+    "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80",
+  lawyerDesk:
+    "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&q=80",
+  courthouse:
+    "https://images.unsplash.com/photo-1505664194772-a919865e902b?auto=format&fit=crop&w=1200&q=80",
+  handshake:
+    "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80",
+  team1:
+    "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=400&q=80",
+  team2:
+    "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=400&q=80",
+  team3:
+    "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80",
+  map:
+    "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1200&q=80",
+};

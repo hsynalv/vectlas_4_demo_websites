@@ -1,0 +1,67 @@
+# Vectlas Studio — Web tasarım seçkisi
+
+Atakum'daki diş klinikleri ve hukuk büroları için dört özgün örnek marka ve web deneyimi. Tamamen frontend; backend, gerçek randevu gönderimi veya veri kaydı içermez.
+
+| Tasarım | Kimlik | Sayfalar |
+|---|---|---|
+| Liva Dental | Açık mavi, doğal portre, sıcak ve ferah | `/demo/dental-light` |
+| NovaDent | Mürdüm / pudra, editoryal tipografi | `/demo/dental-dark`, `/tedaviler`, `/klinik`, `/randevu` |
+| Arven Hukuk | Orman yeşili, serif tipografi, kişisel yaklaşım | `/demo/lawyer-classic` |
+| Atlas Legal | Kobalt / beyaz, mimari fotoğraf, kurumsal yaklaşım | `/demo/lawyer-modern`, `/alanlar`, `/ekip`, `/iletisim` |
+
+Çok sayfalı sitelerin alt yolları ilgili demo köküne eklenir. `/` adresi filtrelenebilir Vectlas tasarım portfolyosudur.
+
+## Çalıştırma
+
+```sh
+npm install
+npm run dev
+npm run build
+npm run preview
+```
+
+## Aktif kaynaklar
+
+- `src/pages/PanelPage.jsx`: portfolyo ve sektör filtreleri
+- `src/demos/ShowcaseDemos.jsx`: dört tasarım ve alt sayfaları
+- `src/components/showcase/Shared.jsx`: marka, menü, form, SSS, footer ve gezinme yardımcıları
+- `src/styles/`: temel kurallar, marka stilleri, portfolyo ve responsive düzenler
+- `public/images/`: yerel olarak sunulan temsili fotoğraflar
+
+Eski demo bileşenleri ve `legacy/` önceki çalışmaları korumak için tutulmuştur; aktif rotalarda kullanılmaz. Three.js bağımlılıkları eski kaynaklar için mevcuttur, yeni sitenin üretim paketine dahil değildir.
+
+## Etkileşimler
+
+- Liva: klavyeyle gezilebilir tedavi sekmeleri; seçilen konuyu randevu formuna aktaran bağlantı
+- NovaDent: iki mekânlı klinik galerisi, büyütme penceresi ve ok tuşlarıyla gezinme
+- Arven: işaretlenebilir ve sıfırlanabilir ilk görüşme hazırlık listesi
+- Atlas: üç çalışma notu ve erişilebilir okuma pencereleri
+- Mobil açılır menü, sektör filtresi, açılır hizmet açıklamaları ve SSS
+- Ad / telefon / konu doğrulamalı örnek randevu ve görüşme akışı
+- Gönderim yerine açıklayıcı önizleme sonucu; bilgi saklanmaz veya herhangi bir sunucuya iletilmez
+- Klavye odağı, içeriğe atlama bağlantıları ve azaltılmış hareket desteği
+- Sayfa değişiminde başa dönüş; bilinmeyen alt sayfalar için 404 görünümü
+
+İşletme adları ve içerikleri örnektir; sahte hasta yorumları, başarı oranları, avukat kimlikleri veya telefon numaraları kullanılmaz. Fotoğraflar temsili olarak işaretlenmiştir.
+
+Yeni etkileşimler `src/components/showcase/Experiences.jsx`, görsel düzenlemeler `src/styles/refinement.css` içindedir. Ek iki mekân görselinin üretim modu ve tam promptları `public/images/POLISH-GENERATED.md` dosyasındadır.
+
+## Görseller
+
+Fotoğraflar Unsplash kaynaklıdır ve sayfa yüklemesi sırasında uzaktan istenmez:
+
+- `portrait.jpg`: https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91
+- `clinic.jpg`: images.unsplash.com/photo-1629909613654-28e377c37b09
+- `dental.jpg`: images.unsplash.com/photo-1609840114035-3c981b782dfe
+- `architecture.jpg`: images.unsplash.com/photo-1486406146926-c627a92ad1ab
+- `columns.jpg`: images.unsplash.com/photo-1497366754035-f200968a6e72
+- `office.jpg`: images.unsplash.com/photo-1497366811353-6870744d04b2
+
+Yazı tipleri: Google Fonts üzerinden DM Sans, Lora ve Manrope. Vercel SPA yönlendirmesi `vercel.json` içinde hazırdır.
+
+
+## Premium açılışlar
+
+Premium sitelerin alt bölümleri de ayrı bir kompozisyon kullanır (`src/styles/premium-depth.css`): NovaDent'te mürdüm zemin üzerinde kademeli fotoğraflı tedaviler, görsele bindirilmiş galeri açıklaması ve özel tedavi sayfası; Atlas'ta koyu zeminli numaralı hizmet listesi, asimetrik çalışma notları ve ayrı iletişim düzeni bulunur. Standart tasarımların stilleri bu dosya tarafından değiştirilmez.
+
+NovaDent ve Atlas Legal ana sayfaları, görsel üzerine yazılı tam genişlikte hero kullanır. Menü ana sayfada görsel üzerinde, alt sayfalarda normal konumundadır. Portfolyo önizlemeleri aynı düzenleri yansıtır. Bu iki açılış için yerleşik image_gen ile üretilen temsili mekân görsellerinin dosyaları ve tam promptları `public/images/GENERATED.md` içindedir; yukarıdaki Unsplash kaynak listesi diğer fotoğrafları kapsar.

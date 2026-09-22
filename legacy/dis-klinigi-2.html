@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NovaDent Clinic</title>
+<style>
+:root{--bg:#0c1116;--panel:#131a21;--gold:#d2b173;--cream:#f4efe6;--muted:#9ca8b2;--line:#26303a}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif} a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:auto;padding:0 28px} header{position:absolute;z-index:10;left:0;right:0;top:0} .nav{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.14)}
+.brand{font-size:24px;letter-spacing:.15em} .brand span{color:var(--gold)} nav{display:flex;gap:28px;align-items:center;font-family:Arial,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.12em}
+.book{border:1px solid var(--gold);padding:12px 16px;color:var(--gold)} .menu{display:none;background:none;border:0;color:#fff;font-size:24px}
+.hero{min-height:760px;display:flex;align-items:end;padding:160px 0 72px;background:linear-gradient(90deg,rgba(8,12,15,.92) 0%,rgba(8,12,15,.6) 48%,rgba(8,12,15,.18) 100%),url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1700&q=88') center/cover}
+.hero .copy{max-width:730px} .kicker{font-family:Arial,sans-serif;color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:12px} h1{font-size:74px;line-height:1.02;font-weight:500;margin:22px 0;letter-spacing:-2px}
+.hero p{font-family:Arial,sans-serif;color:#cad1d6;font-size:18px;line-height:1.7;max-width:620px} .actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap} .btn{font-family:Arial,sans-serif;padding:15px 20px;background:var(--gold);color:#10151a;font-weight:700} .btn.alt{background:transparent;color:var(--cream);border:1px solid #67717a}
+section{padding:90px 0} .intro{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px;align-items:start} h2{font-size:50px;font-weight:500;margin:0;letter-spacing:-1px}
+.intro p,.service p,.note{font-family:Arial,sans-serif;color:var(--muted);line-height:1.8} .services{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);margin-top:55px}
+.service{padding:32px 30px 32px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:72px 1fr;gap:18px} .service:nth-child(even){padding-left:30px;border-left:1px solid var(--line)}
+.num{font-size:18px;color:var(--gold)} .service h3{font-size:28px;font-weight:500;margin:0 0 8px} .gallery{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+.photo{min-height:520px;background-position:center;background-size:cover} .photo.a{background-image:url('https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1100&q=85')} .photo.b{background-image:url('https://images.unsplash.com/photo-1606265752439-1f18756aa376?auto=format&fit=crop&w=900&q=85')}
+.panel{background:var(--panel)} .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center} .contact-box{border:1px solid var(--line);padding:34px;font-family:Arial,sans-serif} .contact-box div{padding:13px 0;border-bottom:1px solid var(--line)} footer{padding:34px 0;border-top:1px solid var(--line);font-family:Arial,sans-serif;color:#7f8b95;font-size:13px}
+@media(max-width:820px){nav{display:none;position:absolute;top:88px;left:20px;right:20px;background:#10161c;padding:20px;flex-direction:column;align-items:flex-start} nav.open{display:flex} .menu{display:block} h1{font-size:52px} .intro,.gallery,.contact{grid-template-columns:1fr} .services{grid-template-columns:1fr} .service,.service:nth-child(even){padding:28px 0;border-left:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">NOVA<span>DENT</span></a><button class="menu" data-menu>☰</button><nav data-nav><a href="#yaklasim">Yaklaşım</a><a href="#hizmetler">Tedaviler</a><a href="#iletisim">İletişim</a><a class="book" href="#iletisim">Randevu</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="copy"><span class="kicker">Contemporary Dental Care</span><h1>Detaylara önem veren modern diş hekimliği.</h1><p>NovaDent; estetik, fonksiyon ve uzun vadeli ağız sağlığını birlikte ele alan kişiselleştirilmiş tedavi planları sunar.</p><div class="actions"><a class="btn" href="#iletisim">Randevu Talebi</a><a class="btn alt" href="#hizmetler">Tedavileri Gör</a></div></div></div></section>
+<section id="yaklasim"><div class="wrap"><div class="intro"><span class="kicker">Felsefemiz</span><div><h2>Az, doğru ve iyi planlanmış müdahale.</h2><p>Her hastayı ayrı değerlendiriyor; tanı, planlama ve tedavi süreçlerini güncel klinik yaklaşım ve dijital tekniklerle destekliyoruz.</p></div></div></div></section>
+<section id="hizmetler" class="panel"><div class="wrap"><span class="kicker">Tedavi Alanları</span><div class="services">
+<div class="service"><div class="num">01</div><div><h3>Gülüş Tasarımı</h3><p>Doğal yüz oranlarına ve kişisel beklentilere göre estetik planlama.</p></div></div>
+<div class="service"><div class="num">02</div><div><h3>İmplantoloji</h3><p>Eksik dişlerin fonksiyonel ve estetik olarak rehabilitasyonu.</p></div></div>
+<div class="service"><div class="num">03</div><div><h3>Restoratif Tedavi</h3><p>Diş dokusunu korumaya odaklanan çağdaş restoratif çözümler.</p></div></div>
+<div class="service"><div class="num">04</div><div><h3>Periyodik Bakım</h3><p>Uzun dönem ağız sağlığı için düzenli kontrol ve koruyucu bakım.</p></div></div>
+</div></div></section>
+<section><div class="wrap gallery"><div class="photo a"></div><div class="photo b"></div></div></section>
+<section id="iletisim" class="panel"><div class="wrap contact"><div><span class="kicker">İletişim</span><h2>Kliniğimizi ziyaret edin.</h2><p class="note">İlk muayene ve bilgi talepleriniz için bize telefon veya WhatsApp üzerinden ulaşabilirsiniz.</p></div><div class="contact-box"><div><b>Telefon</b><br>0362 000 00 00</div><div><b>Adres</b><br>Atakum, Samsun</div><div><b>Çalışma Saatleri</b><br>Pzt–Cmt 09:00–19:00</div></div></div></section>
+</main><footer><div class="wrap">© 2026 NovaDent Clinic · Tüm hakları saklıdır.</div></footer>
+
+<script>
+  const btn = document.querySelector('[data-menu]');
+  const nav = document.querySelector('[data-nav]');
+  if(btn && nav){
+    btn.addEventListener('click',()=>nav.classList.toggle('open'));
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', e=>{
+      const id=a.getAttribute('href');
+      const el=document.querySelector(id);
+      if(el){e.preventDefault(); el.scrollIntoView({behavior:'smooth'}); nav?.classList.remove('open');}
+    })
+  })
+</script>
+
+</body></html>

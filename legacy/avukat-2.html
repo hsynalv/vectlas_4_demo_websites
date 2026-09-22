@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas Legal</title>
+<style>
+:root{--bg:#111214;--card:#191b1e;--text:#f2f0eb;--muted:#9b9c9e;--copper:#c48058;--line:#2b2d31}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif} a{color:inherit;text-decoration:none} .wrap{max-width:1220px;margin:auto;padding:0 28px}
+header{position:sticky;top:0;z-index:20;background:rgba(17,18,20,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)} .nav{height:78px;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;letter-spacing:.04em} .brand i{font-style:normal;color:var(--copper)} nav{display:flex;gap:26px;align-items:center;font-size:13px;color:#c5c7ca} .cta-sm{border:1px solid var(--copper);color:#f2c0a4;padding:11px 15px}
+.menu{display:none;color:#fff;background:none;border:0;font-size:24px}
+.hero{padding:82px 0 58px} .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:end} .eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--copper)}
+h1{font-size:76px;line-height:.95;letter-spacing:-4px;margin:20px 0 28px;max-width:840px} .hero p{font-size:18px;color:var(--muted);line-height:1.7;max-width:640px} .side-card{background:var(--card);border:1px solid var(--line);padding:28px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between}
+.side-card b{font-size:34px} .side-card span{color:var(--muted);line-height:1.6} .bar{height:4px;background:linear-gradient(90deg,var(--copper) 0 38%,#34363a 38%)}
+.visual{height:430px;margin-top:46px;background:linear-gradient(90deg,rgba(17,18,20,.1),rgba(17,18,20,.45)),url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1800&q=86') center/cover;border:1px solid var(--line)}
+section{padding:86px 0;border-top:1px solid var(--line)} .split{display:grid;grid-template-columns:.65fr 1.35fr;gap:50px} h2{font-size:48px;letter-spacing:-2px;margin:0} .muted{color:var(--muted);line-height:1.8} .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px}
+.box{padding:26px;background:var(--card);border:1px solid var(--line)} .box .n{color:var(--copper);font-size:12px;letter-spacing:.16em} .box h3{font-size:22px;margin:14px 0} .box p{color:var(--muted);line-height:1.65;margin:0}
+.list{border-top:1px solid var(--line);margin-top:36px} .row{display:grid;grid-template-columns:80px 1fr 28px;gap:18px;padding:22px 0;border-bottom:1px solid var(--line);align-items:center} .row span:first-child{color:var(--copper)} .row strong{font-size:22px} .arrow{color:var(--copper);font-size:22px}
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:20px} .contact-main{padding:38px;background:var(--copper);color:#111214} .contact-main h2{font-size:44px} .contact-main p{line-height:1.7} .contact-side{padding:34px;border:1px solid var(--line)} .contact-side div{padding:15px 0;border-bottom:1px solid var(--line);color:#c3c4c6}
+footer{padding:34px 0;color:#777;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:820px){nav{display:none;position:absolute;top:78px;left:0;right:0;background:#141518;padding:20px 28px;flex-direction:column;align-items:flex-start} nav.open{display:flex} .menu{display:block} .hero-grid,.split,.contact{grid-template-columns:1fr} h1{font-size:52px} .grid3{grid-template-columns:1fr} .visual{height:320px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">ATLAS <i>LEGAL</i></a><button class="menu" data-menu>☰</button><nav data-nav><a href="#hizmet">Hizmetler</a><a href="#yaklasim">Yaklaşım</a><a href="#iletisim">İletişim</a><a class="cta-sm" href="#iletisim">Görüşme Planla</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="hero-grid"><div><span class="eyebrow">Hukuk · Strateji · Danışmanlık</span><h1>Karmaşık hukuki süreçlere net yaklaşım.</h1><p>Atlas Legal; ticari hayatın ve bireysel hukuki ihtiyaçların gerektirdiği süreçlerde analiz, danışmanlık ve temsil hizmeti sunar.</p></div><div class="side-card"><div class="bar"></div><b>Strateji önce gelir.</b><span>Her dosyada hedefleri, riskleri ve olası seçenekleri birlikte değerlendiriyoruz.</span></div></div><div class="visual"></div></div></section>
+<section id="hizmet"><div class="wrap"><div class="split"><span class="eyebrow">Uzmanlık Alanları</span><div><h2>İş dünyasına ve bireylere yönelik hukuki destek.</h2><div class="list"><div class="row"><span>01</span><strong>Şirketler & Sözleşmeler</strong><span class="arrow">↗</span></div><div class="row"><span>02</span><strong>İş ve Sosyal Güvenlik Hukuku</strong><span class="arrow">↗</span></div><div class="row"><span>03</span><strong>Uyuşmazlık Çözümü</strong><span class="arrow">↗</span></div><div class="row"><span>04</span><strong>Gayrimenkul & Kira İlişkileri</strong><span class="arrow">↗</span></div></div></div></div></div></section>
+<section id="yaklasim"><div class="wrap"><div class="split"><span class="eyebrow">Yaklaşımımız</span><div><h2>Hız değil; doğru değerlendirme, düzenli takip.</h2><p class="muted">Hukuki süreçlerde beklentilerin ve risklerin baştan doğru ele alınması gerektiğine inanıyoruz. Bu nedenle her dosyada sistematik bir çalışma biçimi benimsiyoruz.</p></div></div>
+<div class="grid3"><div class="box"><span class="n">01 / ANALİZ</span><h3>Dosyayı Anlamak</h3><p>Belgeler, hedefler ve uyuşmazlığın temel noktaları değerlendirilir.</p></div><div class="box"><span class="n">02 / STRATEJİ</span><h3>Seçenekleri Belirlemek</h3><p>Hukuki yollar, olası sonuçlar ve süreç birlikte ele alınır.</p></div><div class="box"><span class="n">03 / TAKİP</span><h3>Düzenli İletişim</h3><p>Süreç boyunca gelişmeler ve sonraki adımlar paylaşılır.</p></div></div></div></section>
+<section id="iletisim"><div class="wrap contact"><div class="contact-main"><span class="eyebrow" style="color:#5b2f19">İletişim</span><h2>Bir görüşme planlayın.</h2><p>Dosyanız hakkında ön değerlendirme için iletişim bilgilerimiz üzerinden bize ulaşabilirsiniz.</p></div><div class="contact-side"><div><b>Telefon</b><br>0362 000 00 00</div><div><b>E-posta</b><br>info@atlaslegal.com</div><div><b>Ofis</b><br>Atakum / Samsun</div></div></div></section>
+</main><footer><div class="wrap">© 2026 Atlas Legal · Hukuki bilgilendirme amaçlı örnek web sitesi.</div></footer>
+
+<script>
+  const btn = document.querySelector('[data-menu]');
+  const nav = document.querySelector('[data-nav]');
+  if(btn && nav){
+    btn.addEventListener('click',()=>nav.classList.toggle('open'));
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', e=>{
+      const id=a.getAttribute('href');
+      const el=document.querySelector(id);
+      if(el){e.preventDefault(); el.scrollIntoView({behavior:'smooth'}); nav?.classList.remove('open');}
+    })
+  })
+</script>
+
+</body></html>

@@ -1,0 +1,729 @@
+/* Liva: daylight, soft blue, generous curves. */
+.liva {
+  --paper: #fafcfd;
+  --ink: #153959;
+  --accent: #245c9d;
+  --muted: #5c7182;
+  --line: #d8e3eb;
+}
+.liva-topline {
+  background: #e9f1f8;
+  padding: 9px 5vw;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  letter-spacing: 0.02em;
+}
+.liva .button,
+.liva .nav-action {
+  border-radius: 50px;
+}
+.liva-hero {
+  display: grid;
+  grid-template-columns: 1.06fr 1fr;
+  max-width: 1600px;
+  margin: auto;
+  padding: 45px 5vw 55px;
+  gap: 35px;
+}
+.liva-hero-copy {
+  padding: 45px 0 20px;
+  position: relative;
+}
+.liva-hero h1 {
+  font-size: clamp(56px, 6.2vw, 94px);
+}
+.liva-hero h1 em {
+  color: #3675ad;
+}
+.liva-hero-copy > p:not(.eyebrow) {
+  max-width: 345px;
+  font-size: 13px;
+  margin: 28px 0 30px;
+}
+.liva-hero-foot {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 50px;
+  font-size: 10px;
+  line-height: 1.8;
+}
+.line-flower {
+  font-size: 42px;
+  color: #719bbf;
+  line-height: 1;
+}
+.liva-hero-foot strong {
+  font-weight: 500;
+}
+.liva-hero-photo {
+  position: relative;
+  min-height: 570px;
+  overflow: hidden;
+  border-radius: 220px 220px 16px 16px;
+  background: #d7e5ee;
+}
+.liva-hero-photo .photo {
+  position: absolute;
+  inset: 0;
+  object-position: 50% 36%;
+}
+.liva-photo-tag {
+  position: absolute;
+  left: 28px;
+  bottom: 45px;
+  color: #fff;
+  font-size: 22px;
+  line-height: 1.4;
+  text-shadow: 0 2px 15px #0008;
+}
+.liva-photo-tag em {
+  font-size: 19px;
+}
+.photo-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  font-size: 8px;
+  letter-spacing: 0.06em;
+  background: #153959;
+  color: #fff;
+  padding: 12px 25px;
+}
+.liva-service-strip {
+  background: #eaf2f8;
+  border-block: 1px solid #dce6ee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 6vw;
+  font-size: 12px;
+}
+.liva-service-strip i {
+  font-style: normal;
+  color: #6a9dc9;
+  font-size: 20px;
+}
+.liva-intro {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 50px;
+}
+.liva-intro > div > p {
+  max-width: 550px;
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 25px;
+}
+.liva-intro h2 em {
+  color: #5b88aa;
+}
+.liva-treatments {
+  padding-top: 10px;
+}
+.liva-treatments h2 {
+  font-size: 38px;
+}
+.liva-treatment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.liva-treatment-grid article {
+  background: #edf4f9;
+  border-radius: 12px;
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.liva-treatment-grid article:nth-child(even) {
+  background: #f1f3ee;
+}
+.dental-symbol {
+  font-size: 43px;
+  line-height: 1;
+  display: block;
+  margin-bottom: 50px;
+  color: #447dae;
+}
+.liva-treatment-grid h3 {
+  font-size: 21px;
+  min-height: 52px;
+  max-width: 170px;
+}
+.liva-treatment-grid p {
+  font-size: 11px;
+  color: var(--muted);
+  margin: 17px 0 30px;
+}
+.liva-treatment-grid a {
+  margin-top: auto;
+  border: 1px solid #bbcfdf;
+  border-radius: 50%;
+  padding: 10px;
+}
+.liva-treatment-grid a:hover {
+  background: white;
+}
+.liva-clinic {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #e5eef5;
+}
+.liva-clinic > img {
+  min-height: 490px;
+}
+.liva-clinic > div {
+  padding: 75px 6vw;
+  align-self: center;
+}
+.liva-clinic p:not(.eyebrow) {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 25px 0;
+}
+.liva .contact-section {
+  background: #eaf2f8;
+  max-width: none;
+}
+.liva .form-panel {
+  background: #fff;
+  border-radius: 16px;
+}
+
+/* NovaDent: aubergine ink and a photographic, editorial composition. */
+.nova {
+  --paper: #f8f2ef;
+  --ink: #402e40;
+  --accent: #543a50;
+  --muted: #796a73;
+  --line: #dbced3;
+  --display: "DM Sans", sans-serif;
+}
+.nova .site-header {
+  background: #f8f2eff5;
+}
+.nova .nav-action {
+  background: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+.nova h1 {
+  font-size: clamp(55px, 6.2vw, 94px);
+}
+.nova h1 em {
+  font-size: 0.92em;
+  color: #846678;
+}
+.nova-philosophy {
+  display: grid;
+  grid-template-columns: 0.7fr 1.5fr 1fr;
+  gap: 4vw;
+  border-top: 1px solid var(--line);
+}
+.nova-philosophy h2 {
+  font-size: 40px;
+}
+.nova-philosophy > div > p {
+  font-size: 13px;
+  color: var(--muted);
+}
+.nova-philosophy .text-link {
+  margin-top: 25px;
+}
+.nova-services {
+  background: #eee2e6;
+  max-width: none;
+}
+.nova-services .section-heading {
+  font-size: 11px;
+  margin-bottom: 25px;
+}
+.nova-services .eyebrow {
+  margin-bottom: 0;
+}
+.nova-service-row {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 29px 0;
+  border-top: 1px solid #d3bec8;
+}
+.nova-service-row h2 {
+  font-size: 48px;
+  flex: 1;
+  transition: transform 0.3s;
+}
+.nova-service-row > span {
+  font-size: 12px;
+  width: 240px;
+  color: var(--muted);
+}
+.nova-service-row > svg {
+  width: 29px;
+  height: 29px;
+}
+.nova-service-row:hover h2 {
+  transform: translateX(10px);
+}
+.nova-editorial {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.nova-editorial > img {
+  height: 550px;
+}
+.nova-editorial > div {
+  padding: 80px 6vw;
+  align-self: center;
+}
+.nova-editorial h2 {
+  font-size: 45px;
+}
+.nova-editorial p:not(.eyebrow) {
+  font-size: 13px;
+  margin: 25px 0;
+  color: var(--muted);
+}
+.nova .site-footer {
+  background: #402e40;
+}
+.nova .contact-section {
+  min-height: 75vh;
+}
+.treatment-detail-list {
+  padding-top: 0;
+}
+.treatment-detail-list article {
+  padding: 42px 0;
+  display: grid;
+  grid-template-columns: 0.4fr 1.1fr 1fr;
+  gap: 40px;
+  border-top: 1px solid var(--line);
+}
+.treatment-type {
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  padding-top: 9px;
+}
+.treatment-detail-list h2 {
+  font-size: 32px;
+}
+.treatment-detail-list p {
+  font-size: 13px;
+  color: var(--muted);
+}
+.treatment-detail-list .large-copy {
+  font-family: "Lora", serif;
+  font-style: italic;
+  font-size: 19px;
+  margin-top: 13px;
+}
+.treatment-detail-list .text-link {
+  margin-top: 22px;
+}
+
+/* Arven: private practice, forest ink and architectural quiet. */
+.arven {
+  --paper: #f4f4ee;
+  --ink: #223a32;
+  --accent: #324b40;
+  --muted: #6a766c;
+  --line: #d5dad0;
+  --display: "Lora", serif;
+}
+.arven .site-header {
+  background: #223a32;
+  color: #f0f1df;
+  border-bottom: 1px solid #ffffff20;
+}
+.arven .nav-action {
+  background: transparent;
+  color: #e3e9cc;
+  border: 1px solid #b4bea180;
+}
+.arven .brand small {
+  color: #c4ccb5;
+}
+.arven-hero {
+  background: #223a32;
+  color: #f2f2e5;
+  padding: 30px 6vw 25px;
+}
+.arven-hero-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 8px;
+  letter-spacing: 0.15em;
+  color: #bdc7b2;
+}
+.arven-hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 40px;
+  padding: 45px 0;
+  max-width: 1450px;
+  margin: auto;
+  align-items: center;
+}
+.arven-hero h1 {
+  font-size: clamp(54px, 5.8vw, 88px);
+  font-weight: 400;
+  letter-spacing: -0.05em;
+  line-height: 1.13;
+}
+.arven-hero h1 em {
+  color: #c5d0ac;
+}
+.arven-hero-grid > div > p {
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 25px 0 30px;
+  color: #c9d0c3;
+}
+.arven-hero .button {
+  background: #dfe5ce;
+  color: #223a32;
+}
+.arven-hero-visual {
+  height: 490px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 200px 200px 0 0;
+}
+.arven-hero-visual .photo {
+  filter: brightness(0.62) saturate(0.5);
+}
+.arven-visual-letter {
+  position: absolute;
+  left: 50%;
+  top: 44%;
+  transform: translate(-50%, -50%);
+  font-size: 260px;
+  font-family: "Lora", serif;
+  font-weight: 400;
+  line-height: 1;
+  color: #eef0da99;
+  mix-blend-mode: screen;
+}
+.arven-visual-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 24px;
+  text-align: center;
+  font-size: 8px;
+  letter-spacing: 0.12em;
+}
+.arven-hero-bottom {
+  border-top: 1px solid #ffffff25;
+  padding-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  color: #c9d0c3;
+}
+.arven-intro {
+  display: grid;
+  grid-template-columns: 0.6fr 1.5fr;
+  gap: 7vw;
+}
+.arven-intro h2 {
+  font-size: 50px;
+}
+.two-column-copy {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 35px;
+}
+.two-column-copy p {
+  font-size: 13px;
+  color: var(--muted);
+}
+.arven-areas {
+  padding-top: 20px;
+}
+.arven-areas h2 {
+  font-size: 39px;
+}
+.law-area-list {
+  border-top: 1px solid var(--line);
+}
+.law-area-list details {
+  border-bottom: 1px solid var(--line);
+}
+.law-area-list summary {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  padding: 30px 0;
+}
+.law-area-list summary h3 {
+  font-size: 29px;
+}
+.law-area-list summary > span {
+  font-size: 30px;
+  font-weight: 300;
+}
+.law-area-list details[open] summary > span {
+  transform: rotate(45deg);
+}
+.law-area-list details > div {
+  max-width: 650px;
+  padding-bottom: 30px;
+  display: grid;
+  gap: 20px;
+}
+.law-area-list p {
+  font-size: 13px;
+  color: var(--muted);
+}
+.law-area-list details > div > span {
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+.law-area-list .text-link {
+  justify-self: start;
+}
+.arven-statement {
+  padding: 75px 24px 85px;
+  text-align: center;
+  background: #e2e7d9;
+}
+.arven-statement > span {
+  display: block;
+  font-family: "Lora", serif;
+  font-size: 85px;
+  line-height: 1;
+  color: #829173;
+}
+.arven-statement h2 {
+  font-size: 43px;
+}
+.arven-statement > p {
+  font-size: 8px;
+  letter-spacing: 0.17em;
+  margin-top: 28px;
+}
+.arven-process {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 70px;
+}
+.arven-process h2 {
+  font-size: 43px;
+}
+.arven-process ol {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.arven-process li {
+  display: flex;
+  gap: 25px;
+  padding: 25px 0;
+  border-bottom: 1px solid var(--line);
+}
+.arven-process li:first-child {
+  padding-top: 0;
+}
+.arven-process li > span {
+  font-size: 11px;
+  color: var(--muted);
+  padding-top: 5px;
+}
+.arven-process h3 {
+  font-size: 23px;
+}
+.arven-process li p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.arven .contact-section {
+  border-top: 1px solid var(--line);
+}
+
+/* Atlas: contemporary practice, blue structure and a clear grid. */
+.atlas {
+  --paper: #fff;
+  --ink: #132943;
+  --accent: #2450c6;
+  --muted: #66758a;
+  --line: #d8e0e9;
+  --display: "DM Sans", sans-serif;
+}
+.atlas .brand {
+  color: #1e43a0;
+}
+.atlas .site-header-inner {
+  min-height: 94px;
+}
+.atlas h1 {
+  font-weight: 500;
+  font-size: clamp(52px, 5.6vw, 85px);
+  line-height: 1.1;
+}
+.atlas h1 > span {
+  color: var(--accent);
+}
+.atlas-topic-strip {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 28px 6vw;
+  border-bottom: 1px solid var(--line);
+  background: #f2f5fa;
+}
+.atlas-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px 9vw;
+}
+.atlas-intro > .eyebrow {
+  grid-column: 1/-1;
+  margin-bottom: 0;
+  color: var(--accent);
+}
+.atlas-intro h2 {
+  font-size: 43px;
+}
+.atlas-intro > div p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.atlas-practices {
+  padding-top: 20px;
+}
+.atlas-practices h2 {
+  font-size: 35px;
+}
+.atlas-practice-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-left: 1px solid var(--line);
+}
+.atlas-practice-grid > a {
+  padding: 30px 25px;
+  border: 1px solid var(--line);
+  border-left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  transition: background 0.2s;
+  min-height: 280px;
+}
+.atlas-practice-grid > a:hover {
+  background: #eff4ff;
+}
+.atlas-practice-grid h3 {
+  font-size: 24px;
+  max-width: 170px;
+}
+.atlas-practice-grid p {
+  font-size: 12px;
+  margin: 16px 0 28px;
+  color: var(--muted);
+}
+.atlas-practice-grid > a > span {
+  font-size: 9px;
+  color: var(--muted);
+  margin-top: auto;
+}
+.atlas-practice-grid svg {
+  margin-top: 25px;
+  color: var(--accent);
+}
+.atlas-callout {
+  background: #244fc6;
+  color: white;
+  padding: 80px 6vw;
+  position: relative;
+}
+.atlas-callout h2 {
+  font-size: 53px;
+}
+.atlas-callout .button {
+  background: white;
+  color: #244fc6;
+  margin-top: 30px;
+}
+.atlas .site-footer {
+  background: #102641;
+}
+.atlas .site-footer .brand {
+  color: #fff;
+}
+.atlas .page-intro > h1 {
+  font-size: 70px;
+}
+.atlas-area-details {
+  padding-top: 0;
+}
+.atlas-area-details article {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7vw;
+  padding: 48px 0;
+  border-top: 1px solid var(--line);
+}
+.atlas-area-details h2 {
+  font-size: 39px;
+}
+.atlas-area-details article > div > p:not(.eyebrow) {
+  font-size: 14px;
+  color: var(--muted);
+}
+.atlas-area-details ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 25px 0;
+}
+.atlas-area-details li {
+  font-size: 10px;
+  background: #eff3fa;
+  padding: 8px 12px;
+}
+.atlas-team-copy {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7vw;
+}
+.atlas-team-copy h2 {
+  font-size: 41px;
+}
+.atlas-team-copy article {
+  border-bottom: 1px solid var(--line);
+  padding: 0 0 25px;
+  margin-bottom: 28px;
+}
+.atlas-team-copy h3 {
+  font-size: 24px;
+}
+.atlas-team-copy p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 13px;
+}
+.atlas .contact-section {
+  min-height: 75vh;
+}
+.atlas .contact-copy h2 > span {
+  color: var(--accent);
+}
