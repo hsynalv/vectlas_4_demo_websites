@@ -75,13 +75,20 @@ const projects = [
       "Çağdaş, net ve kendinden emin. İş dünyasının dilini konuşan kurumsal bir hukuk sitesi.",
   },
 ];
+function StudioLogo() {
+  return (
+    <svg className="studio-logo-image" viewBox="1250 2170 6500 1670" role="img" aria-label="Vectlas">
+      <image href="/images/vectlas-logo.png" width="9000" height="6000" />
+    </svg>
+  );
+}
 export default function PanelPage() {
   const [filter, setFilter] = useState("all");
   return (
     <div className="studio">
       <header className="studio-header">
         <Link to="/" className="studio-logo">
-          vectlas<span>®</span>
+          <StudioLogo />
         </Link>
         <span>DİJİTAL TASARIM STÜDYOSU</span>
         <a href="#koleksiyon">
@@ -207,7 +214,7 @@ export default function PanelPage() {
       </main>
       <footer className="studio-footer">
         <Link to="/" className="studio-logo">
-          vectlas<span>®</span>
+          <StudioLogo />
         </Link>
         <span>Tasarımda karakter. Her ayrıntıda özen.</span>
         <span>© 2026 Vectlas</span>
