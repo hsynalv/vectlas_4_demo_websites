@@ -22,6 +22,10 @@ export function Arrow({ diagonal = false }) {
 }
 
 export function Brand({ kind }) {
+  if (kind === "mola")
+    return <span className="brand brand-mola">mola dental</span>;
+  if (kind === "deniz")
+    return <span className="brand brand-deniz">Deniz Soyer</span>;
   if (kind === "liva")
     return (
       <span className="brand brand-liva">
@@ -323,6 +327,8 @@ export function RouteReset() {
       );
     } else window.scrollTo({ top: 0, behavior: "instant" });
     const titles = {
+      "dental-boutique": "Mola Dental · Gül biraz.",
+      "lawyer-personal": "Av. Deniz Soyer · Önce sizi dinleyelim",
       "dental-light": "Liva Dental · Kendiniz gibi gülümseyin",
       "dental-dark": "NovaDent · Size özgü diş hekimliği",
       "lawyer-classic": "Arven Hukuk · Hukukun insan tarafı",

@@ -1,6 +1,9 @@
 import { Navigate, useParams } from "react-router-dom";
 import { Liva, Nova, Arven, Atlas } from "../demos/ShowcaseDemos.jsx";
+import { Mola, Deniz } from "../demos/CharacterDemos.jsx";
 const demos = {
+  "dental-boutique": Mola,
+  "lawyer-personal": Deniz,
   "dental-light": Liva,
   "dental-dark": Nova,
   "lawyer-classic": Arven,

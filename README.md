@@ -1,9 +1,11 @@
 # Vectlas Studio — Web tasarım seçkisi
 
-Atakum'daki diş klinikleri ve hukuk büroları için dört özgün örnek marka ve web deneyimi. Tamamen frontend; backend, gerçek randevu gönderimi veya veri kaydı içermez.
+Atakum'daki diş klinikleri ve hukuk büroları için altı özgün örnek marka ve web deneyimi. Tamamen frontend; backend, gerçek randevu gönderimi veya veri kaydı içermez.
 
 | Tasarım | Kimlik | Sayfalar |
 |---|---|---|
+| Mola Dental | Sıcak turuncu, büyük tipografi, butik fotoğraf kolajı | `/demo/dental-boutique` |
+| Av. Deniz Soyer | Bordo / taş, sabit yan menü, kişisel portre ve mektup düzeni | `/demo/lawyer-personal` |
 | Liva Dental | Açık mavi, doğal portre, sıcak ve ferah | `/demo/dental-light` |
 | NovaDent | Mürdüm / pudra, editoryal tipografi | `/demo/dental-dark`, `/tedaviler`, `/klinik`, `/randevu` |
 | Arven Hukuk | Orman yeşili, serif tipografi, kişisel yaklaşım | `/demo/lawyer-classic` |
@@ -24,6 +26,7 @@ npm run preview
 
 - `src/pages/PanelPage.jsx`: portfolyo ve sektör filtreleri
 - `src/demos/ShowcaseDemos.jsx`: dört tasarım ve alt sayfaları
+- `src/demos/CharacterDemos.jsx`: Mola ve Deniz Soyer konseptleri; stilleri `src/styles/character.css`
 - `src/components/showcase/Shared.jsx`: marka, menü, form, SSS, footer ve gezinme yardımcıları
 - `src/styles/`: temel kurallar, marka stilleri, portfolyo ve responsive düzenler
 - `public/images/`: yerel olarak sunulan temsili fotoğraflar
@@ -47,6 +50,8 @@ Eski demo bileşenleri ve `legacy/` önceki çalışmaları korumak için tutulm
 Yeni etkileşimler `src/components/showcase/Experiences.jsx`, görsel düzenlemeler `src/styles/refinement.css` içindedir. Ek iki mekân görselinin üretim modu ve tam promptları `public/images/POLISH-GENERATED.md` dosyasındadır.
 
 ## Görseller
+
+Mola ve Deniz Soyer için üretilen temsili portreler `mola-smile.jpg` ve `deniz-portrait.jpg` dosyalarındadır. Yerleşik image_gen modu ve tam promptlar `public/images/CONCEPTS-GENERATED.md` içinde kayıtlıdır. Deniz Soyer kurgusal bir örnek kimliktir; mesleki geçmiş, baro kaydı veya gerçek kişi iddiası içermez.
 
 Fotoğraflar Unsplash kaynaklıdır ve sayfa yüklemesi sırasında uzaktan istenmez:
 

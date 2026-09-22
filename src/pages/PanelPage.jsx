@@ -3,6 +3,30 @@ import { Link } from "react-router-dom";
 import { Arrow, Brand, Photo } from "../components/showcase/Shared.jsx";
 const projects = [
   {
+    id: "dental-boutique",
+    kind: "mola",
+    name: "Mola Dental",
+    sector: "dental",
+    category: "BUTİK DİŞ KLİNİĞİ",
+    format: "Butik konsept",
+    line: <>Gül biraz.</>,
+    image: "mola-smile",
+    description:
+      "Sıcak turuncu, özgür bir kompozisyon ve içten bir karşılama. Diş hekimliğine hayatın içinden bir bakış.",
+  },
+  {
+    id: "lawyer-personal",
+    kind: "deniz",
+    name: "Av. Deniz Soyer",
+    sector: "lawyer",
+    category: "KİŞİSEL AVUKAT SİTESİ",
+    format: "Kişisel konsept",
+    line: <>Deniz Soyer</>,
+    image: "deniz-portrait",
+    description:
+      "Portre odaklı, kişisel ve sakin. Bordo tonlarıyla, doğrudan avukatın sesinden bir tanışma.",
+  },
+  {
     id: "dental-light",
     kind: "liva",
     name: "Liva Dental",
@@ -77,7 +101,12 @@ const projects = [
 ];
 function StudioLogo() {
   return (
-    <svg className="studio-logo-image" viewBox="1250 2170 6500 1670" role="img" aria-label="Vectlas">
+    <svg
+      className="studio-logo-image"
+      viewBox="1250 2170 6500 1670"
+      role="img"
+      aria-label="Vectlas"
+    >
       <image href="/images/vectlas-logo.png" width="9000" height="6000" />
     </svg>
   );
@@ -109,7 +138,7 @@ export default function PanelPage() {
             <p>
               İşletmenizin karakterini taşıyan web siteleri.
               <br />
-              İki sektör, dört farklı bakış. İçeri girin, farkı hissedin.
+              İki sektör, altı farklı bakış. İçeri girin, farkı hissedin.
             </p>
             <span>
               VECTLAS SEÇKİSİ
@@ -121,7 +150,7 @@ export default function PanelPage() {
         <section className="studio-collection" id="koleksiyon">
           <div className="collection-bar">
             <h2>
-              Tasarımları keşfedin <sup>04</sup>
+              Tasarımları keşfedin <sup>06</sup>
             </h2>
             <div
               className="studio-filters"
