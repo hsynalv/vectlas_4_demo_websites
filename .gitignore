@@ -2,3 +2,8 @@ node_modules
 dist
 .DS_Store
 *.log
+
+# Yeni işletme listeleri kişisel telefon içerir; depoya gönderilmez.
+isletmeler-berber-*.xlsx
+isletmeler-kuafor-*.xlsx
+isletmeler-petshop-*.xlsx

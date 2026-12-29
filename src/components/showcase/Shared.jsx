@@ -51,6 +51,10 @@ export function Brand({ kind }) {
         ARVEN<small>HUKUK & DANIŞMANLIK</small>
       </span>
     );
+  if (kind === "kadran")
+    return <span className="brand brand-kadran">KADRAN</span>;
+  if (kind === "pati")
+    return <span className="brand brand-pati">pati köşesi</span>;
   return (
     <span className="brand brand-atlas">
       <span className="atlas-mark" aria-hidden="true">
@@ -138,6 +142,23 @@ export function DemoDock() {
   );
 }
 
+const footerNames = {
+  liva: "Liva Dental",
+  nova: "NovaDent",
+  arven: "Arven Hukuk",
+  atlas: "Atlas Legal",
+  kadran: "Kadran Berber",
+  pati: "Pati Köşesi",
+};
+const footerLines = {
+  liva: "Size zaman ayıran diş hekimliği.",
+  nova: "Size zaman ayıran diş hekimliği.",
+  arven: "Dikkatle dinler. Özenle takip eder.",
+  atlas: "Dikkatle dinler. Özenle takip eder.",
+  kadran: "Vaktinde koltuk. Yerinde kesim.",
+  pati: "Evdeki dostunuz için.",
+};
+
 export function Footer({ kind, base, links = [] }) {
   return (
     <footer className="site-footer">
@@ -149,9 +170,7 @@ export function Footer({ kind, base, links = [] }) {
           Atakum, Samsun
           <br />
           <span>
-            {kind === "liva" || kind === "nova"
-              ? "Size zaman ayıran diş hekimliği."
-              : "Dikkatle dinler. Özenle takip eder."}
+            {footerLines[kind]}
           </span>
         </p>
         <div className="footer-links">
@@ -166,13 +185,7 @@ export function Footer({ kind, base, links = [] }) {
       <div className="footer-bottom">
         <span>
           © {new Date().getFullYear()} ·{" "}
-          {kind === "liva"
-            ? "Liva Dental"
-            : kind === "nova"
-              ? "NovaDent"
-              : kind === "arven"
-                ? "Arven Hukuk"
-                : "Atlas Legal"}
+          {footerNames[kind]}
         </span>
         <span>{demoNotice}</span>
         <Link to="/">Vectlas Studio ↗</Link>
@@ -211,7 +224,23 @@ export function Faq({ items }) {
   );
 }
 
-export function RequestForm({ legal = false }) {
+const localForms = {
+  berber: {
+    team: "berbere",
+    label: "Hangi hizmet?",
+    options: ["Saç kesimi", "Sakal tasarımı", "Saç ve sakal", "Çocuk tıraşı"],
+    button: "Sıra talebini önizle",
+  },
+  petshop: {
+    team: "mağaza ekibine",
+    label: "Kimin için?",
+    options: ["Kedi", "Köpek", "Kuş", "Balık"],
+    button: "Ürün talebini önizle",
+  },
+};
+
+export function RequestForm({ legal = false, sector }) {
+  const local = localForms[sector];
   const { search } = useLocation();
   const requestedSubject = new URLSearchParams(search).get("konu") || "";
   const [complete, setComplete] = useState(false);
@@ -227,7 +256,8 @@ export function RequestForm({ legal = false }) {
         <p>
           Bu bir tanıtım sitesi olduğu için bilgileriniz gönderilmedi veya
           kaydedilmedi. Gerçek sitede talebiniz{" "}
-          {legal ? "büro ekibine" : "klinik ekibine"} iletilir.
+          {local?.team || (legal ? "büro ekibine" : "klinik ekibine")}{" "}
+          iletilir.
         </p>
         <button
           type="button"
@@ -271,7 +301,8 @@ export function RequestForm({ legal = false }) {
         </label>
       </div>
       <label>
-        {legal ? "Görüşme konusu" : "Size nasıl yardımcı olabiliriz?"}
+        {local?.label ||
+          (legal ? "Görüşme konusu" : "Size nasıl yardımcı olabiliriz?")}
         <select
           key={requestedSubject}
           name="subject"
@@ -281,7 +312,9 @@ export function RequestForm({ legal = false }) {
           <option value="" disabled>
             Bir konu seçin
           </option>
-          {(legal
+          {(local
+            ? local.options
+            : legal
             ? [
                 "Şirketler ve sözleşmeler",
                 "İş ilişkileri",
@@ -313,7 +346,8 @@ export function RequestForm({ legal = false }) {
         Örnek formdur; bilgileriniz gönderilmez veya saklanmaz.
       </p>
       <button type="submit" className="button">
-        {legal ? "Görüşme talebini önizle" : "Randevu talebini önizle"}
+        {local?.button ||
+          (legal ? "Görüşme talebini önizle" : "Randevu talebini önizle")}
         <Arrow />
       </button>
     </form>
@@ -337,6 +371,8 @@ export function RouteReset() {
       "dental-dark": "NovaDent · Size özgü diş hekimliği",
       "lawyer-classic": "Arven Hukuk · Hukukun insan tarafı",
       "lawyer-modern": "Atlas Legal · Net bir hukuki bakış",
+      "barber-kadran": "Kadran Berber · Vaktinde koltuk",
+      "pet-pati": "Pati Köşesi · Evdeki dost için",
     };
     document.title =
       titles[pathname.split("/")[2]] ||

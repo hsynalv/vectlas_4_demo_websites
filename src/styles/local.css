@@ -1,0 +1,270 @@
+/* Berber ve petshop konseptleri ile portfolyo önizlemeleri. */
+.site.kadran {
+  --ink: #f1e9da;
+  --paper: #17211e;
+  --accent: #c89b4f;
+  --line: #3a4a44;
+  --muted: #b9c2b8;
+  --display: "DM Sans", sans-serif;
+}
+.site.pati {
+  --ink: #12383a;
+  --paper: #fffaf0;
+  --accent: #0f766e;
+  --line: #e8dcc0;
+  --muted: #4f6a6a;
+  --display: "Manrope", sans-serif;
+}
+.local .site-header,
+.local .site-menu,
+.local .form-panel {
+  background: var(--paper);
+  color: var(--ink);
+}
+.local .button,
+.local .nav-action {
+  background: var(--accent);
+  color: var(--paper);
+}
+.local .eyebrow,
+.local h1 em {
+  color: var(--accent);
+}
+.local input,
+.local select {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--line);
+}
+.local .site-footer {
+  background: var(--paper);
+  color: var(--ink);
+  border-top: 1px solid var(--line);
+}
+.local h2 {
+  font-size: clamp(32px, 3.6vw, 52px);
+  line-height: 1.15;
+  margin: 10px 0 24px;
+}
+.local-booking {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  border-top: 1px solid var(--line);
+}
+.local-booking .form-panel {
+  padding: 34px;
+  border: 1px solid var(--line);
+}
+.kadran-hero {
+  position: relative;
+  min-height: 620px;
+  display: flex;
+  align-items: end;
+}
+.kadran-hero > .photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.45);
+}
+.kadran-hero > div {
+  position: relative;
+  padding: 70px 7vw;
+  color: #f7f1e4;
+}
+.kadran-hero .button {
+  margin-top: 24px;
+}
+.kadran-list {
+  list-style: none;
+  padding: 0;
+}
+.kadran-list li {
+  display: grid;
+  grid-template-columns: 50px 1fr 1.5fr 1fr;
+  gap: 24px;
+  align-items: baseline;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+}
+.kadran-list li > span,
+.kadran-list small {
+  color: var(--accent);
+}
+.kadran-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6vw;
+  padding-right: 7vw;
+}
+.kadran-split .photo {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+}
+.pati-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.local .pati-choices button {
+  padding: 12px 24px;
+  border: 1px solid var(--line);
+  border-radius: 40px;
+  background: transparent;
+  color: var(--ink);
+}
+.local .pati-choices button[aria-pressed="true"] {
+  background: var(--accent);
+  color: #fff;
+}
+.pati-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 5vw;
+  padding: 60px 5vw;
+  background: #ffd86b;
+}
+.pati-hero .photo {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 46% 54% 40% 60% / 55% 45% 55% 45%;
+}
+.pati-hero .button {
+  margin-top: 24px;
+}
+.local .pati-hero .eyebrow,
+.local .pati-hero h1 em {
+  color: #0b5e57;
+}
+.pati-answer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-top: 36px;
+}
+.pati-answer .photo {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.brand-kadran,
+.brand-pati {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.brand-kadran {
+  letter-spacing: 0.14em;
+}
+.preview-kadran {
+  background: #17211e;
+  color: #f1e9da;
+}
+.preview-pati {
+  background: #ffd86b;
+  color: #12383a;
+}
+.preview-kadran .photo,
+.preview-pati .photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.preview-pati .photo {
+  border-radius: 50%;
+}
+.preview-kadran .preview-cta {
+  background: #c89b4f;
+  color: #17211e;
+}
+.preview-pati .preview-cta {
+  background: #0f766e;
+}
+.studio-sector-entry {
+  grid-template-columns: repeat(4, 1fr);
+}
+.studio-sector-entry > a {
+  padding: 24px 18px;
+}
+.studio-sector-entry > a + a {
+  border-left: 1px solid #cbd6cc;
+}
+.studio-sector-entry > a:first-child {
+  border-right: 0;
+}
+.studio-sector-entry > a > span {
+  font-size: 20px;
+}
+.studio-filters {
+  flex-wrap: wrap;
+}
+@media (max-width: 1000px) {
+  .studio-sector-entry {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 700px) {
+  .studio-sector-entry > a {
+    padding: 18px 12px;
+  }
+  .studio-sector-entry > a > span {
+    font-size: 17px;
+  }
+  .collection-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .local-booking,
+  .kadran-split,
+  .pati-hero,
+  .pati-answer {
+    grid-template-columns: 1fr;
+  }
+  .kadran-split {
+    padding: 0 0 40px;
+  }
+  .kadran-split > div {
+    padding: 0 6vw;
+  }
+  .kadran-split .photo,
+  .pati-hero .photo {
+    height: 320px;
+  }
+  .kadran-list li {
+    grid-template-columns: 40px 1fr;
+    gap: 8px 16px;
+  }
+  .kadran-list li p,
+  .kadran-list li small {
+    grid-column: 2;
+  }
+  .local-booking .form-panel {
+    padding: 22px;
+  }
+  .mobile-barber-kadran {
+    color: #17211e;
+  }
+  .mobile-barber-kadran .mobile-contact-primary {
+    background: #17211e;
+  }
+  .mobile-pet-pati {
+    color: #0f766e;
+  }
+  .mobile-pet-pati .mobile-contact-primary {
+    background: #0f766e;
+  }
+}
+/* Bu iki sitede footer açık/kendi zemininde durur; alt satır da okunur kalmalı. */
+.site.local .footer-bottom {
+  color: var(--muted);
+  border-top-color: var(--line);
+}

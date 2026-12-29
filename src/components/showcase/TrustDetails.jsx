@@ -45,6 +45,15 @@ function DetailDialog({ title, onClose, children }) {
 export function MobileContact({ templateId }) {
   const [action, setAction] = useState(null);
   const legal = templateId.startsWith("lawyer");
+  const sector = {
+    "barber-kadran": "berber",
+    "pet-pati": "petshop",
+  }[templateId];
+  const formName = legal
+    ? "Görüşme"
+    : sector === "petshop"
+      ? "Ürün sor"
+      : "Randevu";
   return (
     <>
       <div
@@ -63,7 +72,7 @@ export function MobileContact({ templateId }) {
           className="mobile-contact-primary"
           onClick={() => setAction("form")}
         >
-          {legal ? "Görüşme" : "Randevu"} <Arrow />
+          {formName} <Arrow />
         </button>
       </div>
       {action && (
@@ -81,8 +90,11 @@ export function MobileContact({ templateId }) {
         >
           {action === "form" ? (
             <>
-              <p>Atakum, Samsun · Randevu ile yüz yüze görüşme</p>
-              <RequestForm legal={legal} />
+              <p>
+                Atakum, Samsun
+                {!sector && " · Randevu ile yüz yüze görüşme"}
+              </p>
+              <RequestForm legal={legal} sector={sector} />
             </>
           ) : (
             <>
@@ -100,7 +112,11 @@ export function MobileContact({ templateId }) {
                 className="trust-action"
                 onClick={() => setAction("form")}
               >
-                {legal ? "Görüşme formunu deneyin" : "Randevu formunu deneyin"}{" "}
+                {legal
+                  ? "Görüşme formunu deneyin"
+                  : sector === "petshop"
+                    ? "Talep formunu deneyin"
+                    : "Randevu formunu deneyin"}{" "}
                 <Arrow />
               </button>
             </>

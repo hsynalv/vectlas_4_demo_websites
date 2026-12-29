@@ -134,6 +134,30 @@ const projects = [
     description:
       "Çağdaş, net ve kendinden emin. İş dünyasının dilini konuşan kurumsal bir hukuk sitesi.",
   },
+  {
+    id: "barber-kadran",
+    kind: "kadran",
+    name: "Kadran Berber",
+    sector: "barber",
+    category: "MAHALLE BERBERİ",
+    format: "Tek sayfa",
+    line: <>Vaktinde koltuk.</>,
+    image: "kadran-berber",
+    description:
+      "Koyu yeşil ve pirinç. Sıra almayı öne çıkaran, net bir hizmet listesiyle mahalle berberi.",
+  },
+  {
+    id: "pet-pati",
+    kind: "pati",
+    name: "Pati Köşesi",
+    sector: "pet",
+    category: "PETSHOP",
+    format: "Tek sayfa",
+    line: <>Doğru olanı bulalım.</>,
+    image: "pati-kedi",
+    description:
+      "Güneş sarısı ve turkuaz. Dostunuzu seçerek ilerleyen, neşeli bir petshop.",
+  },
 ];
 const characters = {
   liva: "Ferah",
@@ -144,6 +168,8 @@ const characters = {
   atlas: "Kurumsal",
   deniz: "Kişisel",
   monogram: "Prestijli",
+  kadran: "Net",
+  pati: "Neşeli",
 };
 function StudioLogo() {
   return (
@@ -184,7 +210,7 @@ export default function PanelPage() {
             <p>
               İşletmenizin dijitalde nasıl görünebileceğini keşfedin.
               <br />
-              İki sektör, sekiz farklı kimlik. Size yakın olanı bulun.
+              Dört sektör, on farklı kimlik. Size yakın olanı bulun.
             </p>
             <span>
               VECTLAS SEÇKİSİ
@@ -204,11 +230,21 @@ export default function PanelPage() {
             <small>4 farklı konsept</small>
             <Arrow diagonal />
           </a>
+          <a href="#koleksiyon" onClick={() => setFilter("barber")}>
+            <span>Berberler</span>
+            <small>1 konsept</small>
+            <Arrow diagonal />
+          </a>
+          <a href="#koleksiyon" onClick={() => setFilter("pet")}>
+            <span>Petshoplar</span>
+            <small>1 konsept</small>
+            <Arrow diagonal />
+          </a>
         </div>
         <section className="studio-collection" id="koleksiyon">
           <div className="collection-bar">
             <h2>
-              Tasarımları keşfedin <sup>08</sup>
+              Tasarımları keşfedin <sup>{projects.length}</sup>
             </h2>
             <div
               className="studio-filters"
@@ -219,6 +255,8 @@ export default function PanelPage() {
                 ["all", "Tümü"],
                 ["dental", "Diş klinikleri"],
                 ["lawyer", "Hukuk büroları"],
+                ["barber", "Berberler"],
+                ["pet", "Petshoplar"],
               ].map(([id, label]) => (
                 <button
                   key={id}
@@ -251,9 +289,12 @@ export default function PanelPage() {
                       <div>
                         <h3>{p.line}</h3>
                         <span className="preview-cta">
-                          {p.sector === "dental"
-                            ? "Önce tanışalım"
-                            : "Birlikte değerlendirelim"}{" "}
+                          {{
+                            dental: "Önce tanışalım",
+                            lawyer: "Birlikte değerlendirelim",
+                            barber: "Sıra alın",
+                            pet: "Ürün sorun",
+                          }[p.sector]}{" "}
                           <Arrow />
                         </span>
                       </div>

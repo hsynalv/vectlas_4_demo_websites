@@ -1,6 +1,6 @@
 # Vectlas Studio — Web tasarım seçkisi
 
-Atakum'daki diş klinikleri ve hukuk büroları için sekiz özgün örnek marka ve web deneyimi. Tamamen frontend; backend, gerçek randevu gönderimi veya veri kaydı içermez.
+Atakum'daki diş klinikleri, hukuk büroları, berberler ve petshoplar için on özgün örnek marka ve web deneyimi. Tamamen frontend; backend, gerçek randevu gönderimi veya veri kaydı içermez.
 
 | Tasarım | Kimlik | Sayfalar |
 |---|---|---|
@@ -12,6 +12,10 @@ Atakum'daki diş klinikleri ve hukuk büroları için sekiz özgün örnek marka
 | NovaDent | Mürdüm / pudra, editoryal tipografi | `/demo/dental-dark`, `/tedaviler`, `/klinik`, `/randevu` |
 | Arven Hukuk | Orman yeşili, serif tipografi, kişisel yaklaşım | `/demo/lawyer-classic` |
 | Atlas Legal | Kobalt / beyaz, mimari fotoğraf, kurumsal yaklaşım | `/demo/lawyer-modern`, `/alanlar`, `/ekip`, `/iletisim` |
+| Kadran Berber | Koyu yeşil / pirinç, hizmet listesi ve sıra talebi | `/demo/barber-kadran` |
+| Pati Köşesi | Sarı / turkuaz, evcil dost seçimi | `/demo/pet-pati` |
+
+Yeni üç konsept `src/demos/LocalDemos.jsx` ve `src/styles/local.css` içindedir; görsel kaynakları `public/images/LOCAL-SOURCES.md` dosyasındadır.
 
 Çok sayfalı sitelerin alt yolları ilgili demo köküne eklenir. `/` adresi filtrelenebilir Vectlas tasarım portfolyosudur.
 
